@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Collapsible Sidebar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Toggle button (always visible) -->
+  <button id="toggleSidebar"
+          class="toggle-btn"
+          aria-label="Toggle sidebar"
+          aria-expanded="true"
+          aria-controls="sidebar">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </button>
+
+  <!-- Mobile overlay -->
+  <div id="overlay" class="overlay" aria-hidden="true"></div>
+
+  <!-- Sidebar -->
+  <aside id="sidebar" class="sidebar" role="navigation" aria-label="Primary">
+    <div class="sidebar__header">
+      <a href="#" class="logo" aria-label="Home">
+        <span class="logo__mark">◆</span>
+        <span class="logo__text">Your Logo</span>
+      </a>
+    </div>
+
+    <nav class="nav">
+      <ul>
+        <li>
+          <a href="#" data-tooltip="Dashboard">
+            <span class="icon" aria-hidden="true">
+              <!-- dashboard icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                <path d="M3 13h8V3H3v10zm10 8h8V3h-8v18zM3 21h8v-6H3v6z"/>
+              </svg>
+            </span>
+            <span class="label">Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" data-tooltip="Projects">
+            <span class="icon" aria-hidden="true">
+              <!-- folder icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                <path d="M10 4l2 2h8a2 2 0 012 2v9a3 3 0 01-3 3H5a3 3 0 01-3-3V6a2 2 0 012-2h6z"/>
+              </svg>
+            </span>
+            <span class="label">Projects</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" data-tooltip="Messages">
+            <span class="icon" aria-hidden="true">
+              <!-- message icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                <path d="M21 6H3a1 1 0 00-1 1v10l4-3h15a1 1 0 001-1V7a1 1 0 00-1-1z"/>
+              </svg>
+            </span>
+            <span class="label">Messages</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" data-tooltip="Settings">
+            <span class="icon" aria-hidden="true">
+              <!-- settings icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                <path d="M19.14 12.936a7.952 7.952 0 000-1.872l2.036-1.58a.5.5 0 00.12-.64l-1.928-3.34a.5.5 0 00-.602-.22l-2.4.96a7.95 7.95 0 00-1.62-.94l-.36-2.54a.5.5 0 00-.496-.42h-3.856a.5.5 0 00-.496.42l-.36 2.54a7.95 7.95 0 00-1.62.94l-2.4-.96a.5.5 0 00-.602.22L2.7 8.844a.5.5 0 00.12.64l2.036 1.58a7.952 7.952 0 000 1.872L2.82 14.616a.5.5 0 00-.12.64l1.928 3.34a.5.5 0 00.602.22l2.4-.96c.51.39 1.05.71 1.62.94l.36 2.54a.5.5 0 00.496.42h3.856a.5.5 0 00.496-.42l.36-2.54c.57-.23 1.11-.55 1.62-.94l2.4.96a.5.5 0 00.602-.22l1.928-3.34a.5.5 0 00-.12-.64l-2.036-1.58zM12 15.5A3.5 3.5 0 1115.5 12 3.504 3.504 0 0112 15.5z"/>
+              </svg>
+            </span>
+            <span class="label">Settings</span>
+          </a>
+        </li>
+        <li class="mt-auto">
+          <a href="#" data-tooltip="Logout">
+            <span class="icon" aria-hidden="true">
+              <!-- logout icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                <path d="M10 17l5-5-5-5v3H3v4h7v3zm9 3H12v-2h6V6h-6V4h7a1 1 0 011 1v14a1 1 0 01-1 1z"/>
+              </svg>
+            </span>
+            <span class="label">Logout</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main content -->
+  <main class="content" id="content" tabindex="-1">
+    <section class="container">
+      <h1>Build a Collapsible Sidebar</h1>
+      <p>This example shows a clean layout with a smooth open/close animation. Resize the window to see the mobile behavior.</p>
+
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce lacinia dui nec urna hendrerit, in mollis nisl auctor. Curabitur a sapien sit amet massa tristique luctus. Pellentesque in congue arcu. Morbi dictum, ante at commodo congue, erat ipsum pharetra quam, vel viverra quam augue eget elit.</p>
+      <p>Proin tristique, elit in pharetra suscipit, lorem lacus porta lorem, et volutpat est arcu at velit. Suspendisse potenti. Curabitur euismod ultricies ante, in viverra velit dignissim in.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
